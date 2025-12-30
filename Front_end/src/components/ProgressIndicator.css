@@ -1,0 +1,53 @@
+.progress-indicator {
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.progress-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+}
+
+.step-circle {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  border: 2px solid #85A7FF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  color: #85A7FF;
+  background: white;
+  flex-shrink: 0;
+}
+
+.step-circle.completed {
+  background: #85A7FF;
+  color: white;
+  border-color: #85A7FF;
+}
+
+.step-circle.completed svg {
+  color: white;
+}
+
+.step-number {
+  font-size: 14px;
+  font-weight: 600;
+  color: #85A7FF;
+}
+
+.step-line {
+  width: 60px;
+  height: 4px;
+  background: #85A7FF;
+  border-radius: 2px;
+  margin: 0 4px;
+}
+
+
